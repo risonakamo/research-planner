@@ -1,0 +1,3 @@
+[submodule "research-planner-web"]
+	path = research-planner-web
+	url = https://github.com/risonakamo/research-planner-web.git

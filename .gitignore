@@ -1,0 +1,6 @@
+research-planner-web/node_modules/
+research-planner-web/build/
+cmd/research-planner/web-build/*
+!cmd/research-planner/web-build/.gitkeep
+cmd/research-planner/research-planner.exe
+*.exe~
