@@ -4,3 +4,4 @@ cmd/research-planner/web-build/*
 !cmd/research-planner/web-build/.gitkeep
 cmd/research-planner/research-planner.exe
 *.exe~
+cmd/**/data

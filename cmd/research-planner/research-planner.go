@@ -55,6 +55,11 @@ func main() {
 		MinHeight:      520,
 		EnableFileDrop: true,
 		URL:            "/",
+		KeyBindings: map[string]func(window application.Window){
+			"F12": func(window application.Window) {
+				window.OpenDevTools()
+			},
+		},
 	})
 
 	window.OnWindowEvent(events.Common.WindowFilesDropped, func(event *application.WindowEvent) {
