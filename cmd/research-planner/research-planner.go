@@ -55,6 +55,9 @@ func main() {
 		MinHeight:      520,
 		EnableFileDrop: true,
 		URL:            "/",
+		Permissions: map[application.PermissionType]application.Permission{
+			application.PermissionClipboardRead: application.PermissionAllow,
+		},
 		KeyBindings: map[string]func(window application.Window){
 			"F12": func(window application.Window) {
 				window.OpenDevTools()
