@@ -14,5 +14,5 @@ rm -rf "$APP_DIR/web-build"
 mkdir -p "$APP_DIR/web-build"
 cp -R "$ROOT_DIR/research-planner-web/build/." "$APP_DIR/web-build/"
 
-go build -o cmd/research-planner/research-planner.exe ./cmd/research-planner
+go build -ldflags="-H=windowsgui" -o cmd/research-planner/research-planner.exe ./cmd/research-planner
 "$APP_DIR/research-planner.exe"
